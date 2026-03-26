@@ -1,0 +1,15 @@
+/venv
+config.py
+/debugs
+/prompting
+/tensorboard_logs
+/CLAUDE.md
+/models
+/metrics
+/latex_megafolder
+__pycache__/
+.env
+*.pdf
+# Exclude all .md except README.md
+*.md
+!README.md
